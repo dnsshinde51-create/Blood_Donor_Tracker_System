@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BloodLink | Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ff416c,#ff4b2b);
+    min-height:100vh;
+    color:white;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.2);
+}
+
+.navbar h2{
+    font-weight:600;
+}
+
+.logout-btn{
+    background:white;
+    color:#ff416c;
+    padding:8px 18px;
+    border-radius:20px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    margin:40px 0;
+}
+
+.hero h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+/* CARD SECTION */
+.card-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:20px 8%;
+}
+
+.card{
+    width:220px;
+    height:150px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:0.3s;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    font-size:22px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* ACTION SECTION */
+.actions{
+    text-align:center;
+    margin-top:40px;
+}
+
+.actions button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#ff416c;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.actions button:hover{
+    background:#ffdada;
+}
+
+.footer{
+    text-align:center;
+    margin-top:60px;
+    padding:20px;
+    background:rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    <h2>🩸 BloodLink Dashboard</h2>
+    <a href="Logout" class="logout-btn">Logout</a>
+</div>
+
+<div class="hero">
+    <h1>Welcome, Donor ❤️</h1>
+    <p>Your contribution saves lives.</p>
+</div>
+
+<div class="card-container">
+    <div class="card">
+        <h3>A+</h3>
+        <p>15 Units</p>
+    </div>
+
+    <div class="card">
+        <h3>B+</h3>
+        <p>12 Units</p>
+    </div>
+
+    <div class="card">
+        <h3>O+</h3>
+        <p>20 Units</p>
+    </div>
+
+    <div class="card">
+        <h3>AB+</h3>
+        <p>8 Units</p>
+    </div>
+</div>
+
+<div class="actions">
+    <button>Add Blood</button>
+    <button>Request Blood</button>
+    <button>View Donors</button>
+</div>
+
+<div class="footer">
+    © 2026 BloodLink | Made with ❤️ by Durvesh
+</div>
+
+</body>
+</html>
